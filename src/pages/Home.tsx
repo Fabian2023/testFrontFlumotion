@@ -14,12 +14,12 @@ const Home = () => {
       try {
         const data = await mediaService.getMedias();
 
-        console.log("📦 Medias recibidas del servicio:", data);
+       
 
         setMedias(data);
 
         if (data.length > 0) {
-          console.log("🎬 Video seleccionado:", data[0]);
+          
           setSelectedMedia(data[0]);
         }
       } catch (error) {

@@ -9,7 +9,7 @@ const VideoPlayer = ({ media }: Props) => {
 
  const playerUrl =
   `https://cdnapi.codev8.net/cms-player/default.iframe?injectSrc=${media.mediaroute}`;
-  console.log("playerUrl:", playerUrl);
+  
 
   return (
     <section className="mb-10 flex flex-col items-center">
